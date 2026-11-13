@@ -1,0 +1,11 @@
+block,finding,index,location,cell_text,published,tolerance,rule,fit_tolerance,claimed,note
+F1B1,rng_t3_numpy_legacy_42,0,"Table 3, row 2, column 7",43.745,43.745,0.0005000000005,round,0.0075000000075,1,
+F1B1,rng_t3_numpy_legacy_42,1,"Table 3, row 3, column 7",49.507,49.507,0.0005000000005,round,0.0075000000075,1,
+F1B1,rng_t3_numpy_legacy_42,2,"Table 3, row 4, column 7",47.32,47.32,0.0050000000050000005,round,0.0075000000075,1,
+F1B1,rng_t3_numpy_legacy_42,3,"Table 3, row 5, column 7",45.987,45.987,0.0005000000005,round,0.0075000000075,1,
+F1B1,rng_t3_numpy_legacy_42,4,"Table 3, row 6, column 7",41.56,41.56,0.0050000000050000005,round,0.0075000000075,1,
+F1B1,rng_t3_numpy_legacy_42,5,"Table 3, row 7, column 7",41.56,41.56,0.0050000000050000005,round,0.0075000000075,1,
+F1B1,rng_t3_numpy_legacy_42,6,"Table 3, row 8, column 7",40.581,40.581,0.0005000000005,round,0.0075000000075,1,
+F1B1,rng_t3_numpy_legacy_42,7,"Table 3, row 9, column 7",48.662,48.662,0.0005000000005,round,0.0075000000075,1,
+F1B1,rng_t3_numpy_legacy_42,8,"Table 3, row 10, column 7",46.011,46.011,0.0005000000005,round,0.0075000000075,1,
+F1B1,rng_t3_numpy_legacy_42,9,"Table 3, row 11, column 7",47.081,47.081,0.0005000000005,round,0.0075000000075,1,
